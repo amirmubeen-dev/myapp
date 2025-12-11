@@ -1,13 +1,78 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  padding: 20px;
+}
+
+.App-header h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: #54d3d3;
+  text-shadow: 2px 2px #000;
+}
+
+.slides-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.slide {
+  background: rgba(0, 0, 0, 0.6);
+  border-left: 6px solid #00ffff;
+  padding: 30px 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+}
+
+.slide:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+}
+
+.slide-logo {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.slide h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #46cccc;
+  text-shadow: 1px 1px #000;
+}
+
+.slide p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #e0f7fa;
+}
+
+@media (max-width: 768px) {
+  .App-header h1 {
+    font-size: 2rem;
+  }
+  .slide h2 {
+    font-size: 1.5rem;
+  }
+  .slide p {
+    font-size: 1rem;
+  }
+  .slide-logo {
+    width: 45px;
+  }
 }
